@@ -1,0 +1,42 @@
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE folders
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Game demos (keep the demos/ folder tracked via demos/.gitkeep)
+*.dem
+*.dem.*
+!demos/.gitkeep
+
+# Local environment / secrets
+.env
+.env.*
+
+# Coverage reports
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
